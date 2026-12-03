@@ -17,6 +17,21 @@
                 "search_query": "q='extra search'",
                 "header": {
                   "body": "Header text"
+                },
+                "fields": {
+                  "time": {
+                    "date_search": {
+                      "type": "select"
+                    }
+                  },
+                  "age": {
+                    "age_filter": {
+                      "enabled": false
+                    },
+                    "group_filters": {
+                      "enabled": false
+                    }
+                  }
                 }
               }
             }
@@ -63,6 +78,9 @@
                   "label": "Leeftijd"
                 },
                 "children_only": {
+                  "show": true
+                },
+                "overnight": {
                   "show": true
                 },
                 "language_icons": {
@@ -136,6 +154,9 @@
                   "label": "Leeftijd"
                 },
                 "children_only": {
+                  "show": true
+                },
+                "overnight": {
                   "show": true
                 },
                 "language_icons": {
