@@ -43,6 +43,7 @@ export class BoaPageTemplate implements PageTemplate {
                     time: {
                       date_search: {
                         type: 'date_picker',
+                        school_holidays: true,
                       },
                     },
                     age: {
